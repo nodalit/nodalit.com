@@ -50,7 +50,7 @@ export default [
     client: 'Projekthuset Aron',
     name: 'Core Culture',
     tagline: 'Gratis online værktøjskasse til ledere i små og mellemstore virksomheder. En måling ender i en konkret anbefaling og aktiviteter, der styrker arbejdsfællesskabet.',
-    role: ROLE_CLIENT,
+    role: 'Design og udvikling af målingsværktøjet',
     url: 'https://coreculture.dk/',
     featured: true,
   },
