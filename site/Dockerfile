@@ -14,6 +14,7 @@ RUN apk add --no-cache nginx nginx-mod-http-brotli \
  && ln -sf /dev/stderr /var/log/nginx/error.log
 COPY nginx.conf /etc/nginx/http.d/default.conf
 COPY favicon.png /usr/share/nginx/html/
+COPY email/ /usr/share/nginx/html/email/
 COPY --from=compress /out/ /usr/share/nginx/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
