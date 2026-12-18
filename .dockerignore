@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!nginx.conf
+!index.html
+!app.*.js
+!favicon.png
+!robots.txt
+!email/
+!forslag/

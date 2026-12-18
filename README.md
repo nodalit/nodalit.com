@@ -1,42 +1,10 @@
-# nodalit.com website
+# nodalit.com
 
-Look at the [nuxt 3 documentation](https://v3.nuxtjs.org) to learn more.
+Static site, served by nginx (Docker) via Dokploy; auto-deploys on push to `master`.
 
-## Setup
+- `src/` — source (index.html, css/, js/)
+- `npm run build` — builds `src/` into `index.html` + `app.<hash>.js` in the repo root
+- `forslag/<token>/` — client proposals (noindex; `robots.txt` disallows `/forslag/`)
+- `email/` — hosted assets for the email signature (`email-signature/`)
 
-Make sure to install the dependencies:
-
-```bash
-# yarn
-yarn install
-
-# npm
-npm install
-
-# pnpm
-pnpm install --shamefully-hoist
-```
-
-## Development Server
-
-Start the development server on http://localhost:3000
-
-```bash
-npm run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-npm run build
-```
-
-Locally preview production build:
-
-```bash
-npm run preview
-```
-
-Checkout the [deployment documentation](https://v3.nuxtjs.org/guide/deploy/presets) for more information.
+The Dockerfile copies only named files; a new top-level file needs a COPY line (and a `!` line in `.dockerignore`).
