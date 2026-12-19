@@ -1,0 +1,6 @@
+# Telefontider til 15-minutters samtaler, én pr. linje: ÅÅÅÅ-MM-DD TT:MM
+# Ret filen og push. Tider, der allerede er booket, forbliver optaget.
+# EKSEMPLER – Mads udskifter med sine egne tider:
+2027-01-12 12:00
+2027-01-13 08:30
+2027-01-14 15:30
